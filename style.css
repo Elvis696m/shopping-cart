@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+    color: whitesmoke;
+}
+#labels{
+    width: 100px;
+    border: none;
+}
+#listItems{
+    text-decoration: underline;
+}
+#myBtn{
+    background-color: greenyellow;
+    border: 2px solid;
+    border-radius: 50px;
+}
+#message{
+    color: aqua;
+}
